@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+.env
+security-report.json
+security-report.html
+security-report.pdf
